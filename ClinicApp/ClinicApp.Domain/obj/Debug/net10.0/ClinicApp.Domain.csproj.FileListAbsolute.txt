@@ -1,0 +1,11 @@
+/Users/sevvalbayrak/Development/ClinicApp/ClinicApp.Domain/bin/Debug/net10.0/ClinicApp.Domain.deps.json
+/Users/sevvalbayrak/Development/ClinicApp/ClinicApp.Domain/bin/Debug/net10.0/ClinicApp.Domain.dll
+/Users/sevvalbayrak/Development/ClinicApp/ClinicApp.Domain/bin/Debug/net10.0/ClinicApp.Domain.pdb
+/Users/sevvalbayrak/Development/ClinicApp/ClinicApp.Domain/obj/Debug/net10.0/ClinicApp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sevvalbayrak/Development/ClinicApp/ClinicApp.Domain/obj/Debug/net10.0/ClinicApp.Domain.AssemblyInfoInputs.cache
+/Users/sevvalbayrak/Development/ClinicApp/ClinicApp.Domain/obj/Debug/net10.0/ClinicApp.Domain.AssemblyInfo.cs
+/Users/sevvalbayrak/Development/ClinicApp/ClinicApp.Domain/obj/Debug/net10.0/ClinicApp.Domain.csproj.CoreCompileInputs.cache
+/Users/sevvalbayrak/Development/ClinicApp/ClinicApp.Domain/obj/Debug/net10.0/ClinicApp.Domain.dll
+/Users/sevvalbayrak/Development/ClinicApp/ClinicApp.Domain/obj/Debug/net10.0/refint/ClinicApp.Domain.dll
+/Users/sevvalbayrak/Development/ClinicApp/ClinicApp.Domain/obj/Debug/net10.0/ClinicApp.Domain.pdb
+/Users/sevvalbayrak/Development/ClinicApp/ClinicApp.Domain/obj/Debug/net10.0/ref/ClinicApp.Domain.dll

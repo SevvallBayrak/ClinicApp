@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ClinicApp.API/ClinicApp.API.csproj" />
+  <Project Path="ClinicApp.Application/ClinicApp.Application.csproj" />
+  <Project Path="ClinicApp.Domain/ClinicApp.Domain.csproj" />
+  <Project Path="ClinicApp.Persistence/ClinicApp.Persistence.csproj" />
+</Solution>

@@ -1,0 +1,17 @@
+/Users/sevvalbayrak/Development/ClinicApp/ClinicApp.Persistence/bin/Debug/net10.0/ClinicApp.Persistence.deps.json
+/Users/sevvalbayrak/Development/ClinicApp/ClinicApp.Persistence/bin/Debug/net10.0/ClinicApp.Persistence.dll
+/Users/sevvalbayrak/Development/ClinicApp/ClinicApp.Persistence/bin/Debug/net10.0/ClinicApp.Persistence.pdb
+/Users/sevvalbayrak/Development/ClinicApp/ClinicApp.Persistence/bin/Debug/net10.0/ClinicApp.Application.dll
+/Users/sevvalbayrak/Development/ClinicApp/ClinicApp.Persistence/bin/Debug/net10.0/ClinicApp.Domain.dll
+/Users/sevvalbayrak/Development/ClinicApp/ClinicApp.Persistence/bin/Debug/net10.0/ClinicApp.Application.pdb
+/Users/sevvalbayrak/Development/ClinicApp/ClinicApp.Persistence/bin/Debug/net10.0/ClinicApp.Domain.pdb
+/Users/sevvalbayrak/Development/ClinicApp/ClinicApp.Persistence/obj/Debug/net10.0/ClinicApp.Persistence.csproj.AssemblyReference.cache
+/Users/sevvalbayrak/Development/ClinicApp/ClinicApp.Persistence/obj/Debug/net10.0/ClinicApp.Persistence.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sevvalbayrak/Development/ClinicApp/ClinicApp.Persistence/obj/Debug/net10.0/ClinicApp.Persistence.AssemblyInfoInputs.cache
+/Users/sevvalbayrak/Development/ClinicApp/ClinicApp.Persistence/obj/Debug/net10.0/ClinicApp.Persistence.AssemblyInfo.cs
+/Users/sevvalbayrak/Development/ClinicApp/ClinicApp.Persistence/obj/Debug/net10.0/ClinicApp.Persistence.csproj.CoreCompileInputs.cache
+/Users/sevvalbayrak/Development/ClinicApp/ClinicApp.Persistence/obj/Debug/net10.0/ClinicAp.DB0811B8.Up2Date
+/Users/sevvalbayrak/Development/ClinicApp/ClinicApp.Persistence/obj/Debug/net10.0/ClinicApp.Persistence.dll
+/Users/sevvalbayrak/Development/ClinicApp/ClinicApp.Persistence/obj/Debug/net10.0/refint/ClinicApp.Persistence.dll
+/Users/sevvalbayrak/Development/ClinicApp/ClinicApp.Persistence/obj/Debug/net10.0/ClinicApp.Persistence.pdb
+/Users/sevvalbayrak/Development/ClinicApp/ClinicApp.Persistence/obj/Debug/net10.0/ref/ClinicApp.Persistence.dll
